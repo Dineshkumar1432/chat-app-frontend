@@ -9,7 +9,7 @@ const ChatRoom = () => {
 
 	const fetchMessages = async () => {
 		try {
-			const response = await fetch('http://localhost:5000/messages');
+			const response = await fetch('https://chat-app-backend-2-5mv6.onrender.com/messages');
 			const data = await response.json();
 			setMessages(data);
 		} catch (error) {
