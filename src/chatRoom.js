@@ -19,7 +19,7 @@ const ChatRoom = () => {
 
 	const sendMessage = async () => {
 		try {
-			await fetch('http://localhost:5000/messages', {
+			await fetch('https://chat-app-backend-2-5mv6.onrender.com/messages', {
 				method: 'POST',
 				headers: {
 					'Content-Type': 'application/json',
